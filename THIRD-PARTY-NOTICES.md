@@ -8,6 +8,7 @@
 | Python 3.12 런타임 · 표준 라이브러리 | PSF License 2.0 | 함께 들어가는 OpenSSL(Apache-2.0) · libffi(MIT) · zlib(zlib) · bzip2 · xz(공개) 고지 포함 — https://docs.python.org/3/license.html |
 | PyInstaller 부트로더 | GPL-2.0 + 부트로더 예외(배포 허용) | https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt |
 | three.js r160 (3D 화면) | MIT | Copyright © 2010-2023 three.js authors · 전문은 [licenses/three.js-LICENSE.txt](licenses/three.js-LICENSE.txt) |
+| Microsoft Rocketbox 인물 모델 (가볍게 줄이고 옷을 새로 입힘) | MIT | Copyright (c) 2020 Microsoft · 전문은 [licenses/Rocketbox-LICENSE.txt](licenses/Rocketbox-LICENSE.txt) |
 
 외부 글꼴은 넣지 않았습니다 — 화면은 PC 에 깔린 글꼴을 씁니다.
 게임 창은 PC 에 깔린 Microsoft Edge 로 띄웁니다. Edge 는 앱에 들어 있지 않습니다.
